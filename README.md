@@ -47,14 +47,14 @@ Google Colabで実行する場合は、以下のセルを最初に実行して�
 
 ```python
 # Google Colabでの環境セットアップ
-!pip install -r https://raw.githubusercontent.com/[your-username]/car-value-model/main/requirements.txt
+!pip install -r https://raw.githubusercontent.com/Kura-org/car-value-model/main/requirements.txt
 
 # GitHubからプロジェクトをクローン
-!git clone https://github.com/[your-username]/car-value-model.git
+!git clone https://github.com/Kura-org/car-value-model.git
 %cd car-value-model
 
 # または、以下のようにファイルを個別にダウンロード
-!wget https://raw.githubusercontent.com/[your-username]/car-value-model/main/notebooks/01_exploratory_data_analysis.ipynb
+!wget https://raw.githubusercontent.com/Kura-org/car-value-model/main/notebooks/01_exploratory_data_analysis.ipynb
 ```
 
 ### データの取得
@@ -104,8 +104,39 @@ uploaded = files.upload()  # CarPrice.csvをアップロード
 - 特徴量エンジニアリングの基本
 - 可視化技術
 
+## 🚀 Google Colabクイックスタート
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kura-org/car-value-model/blob/main/notebooks/01_exploratory_data_analysis.ipynb)
+
+Google Colabで今すぐ始める場合は、上記のボタンをクリックしてください！
+
+### Google Colabでの実行手順
+1. 上記のColabリンクをクリック
+2. 最初のセルで以下を実行してデータをアップロード：
+```python
+from google.colab import files
+uploaded = files.upload()  # Kaggleからダウンロードした CarPrice.csv をアップロード
+```
+3. ノートブックを順番に実行
+
+## ⚠️ セキュリティとプライバシーについて
+
+このプロジェクトは教育目的で公開されています。以下の点にご注意ください：
+
+- **個人情報**: このリポジトリには個人情報は含まれていません
+- **データセット**: 使用するデータセットはKaggleの公開データセットです
+- **実行環境**: Google ColabやローカルJupyterで安全に実行できます
+- **APIキー**: 外部APIは使用しません
+
+### 貢献について
+プルリクエストや改善提案を歓迎します！機械学習の学習に役立つ内容であれば、どなたでも貢献していただけます。
+
+## ライセンス
+このプロジェクトはMITライセンスの下で公開されています。教育・学習目的での自由な使用を推奨します。
+
 ## 参考資料
 - [scikit-learn documentation](https://scikit-learn.org/stable/)
 - [pandas documentation](https://pandas.pydata.org/docs/)
 - [matplotlib tutorials](https://matplotlib.org/stable/tutorials/index.html)
 - [seaborn tutorials](https://seaborn.pydata.org/tutorial.html)
+- [Kaggle Dataset](https://www.kaggle.com/datasets/hellbuoy/car-price-prediction)
